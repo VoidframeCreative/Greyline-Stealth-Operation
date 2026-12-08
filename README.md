@@ -42,6 +42,22 @@ The project uses greybox environments to develop and test gameplay mechanics, sp
 
 Screenshots showcasing the current greybox environment and implemented gameplay systems.
 
+![Gameplay 01](Screenshots/Gameplay_01.png)
+
+![Gameplay 02](Screenshots/Gameplay_02.png)
+
+![Gameplay 03](Screenshots/Gameplay_03.png)
+
+![Gameplay 04](Screenshots/Gameplay_04.png)
+
+![Gameplay 05](Screenshots/Gameplay_05.png)
+
+![Gameplay 06](Screenshots/Gameplay_06.png)
+
+![Gameplay 07](Screenshots/Gameplay_07.png)
+
+![Gameplay 08](Screenshots/Gameplay_08.png)
+
 
 ## 👨‍💻 Project Purpose
 
