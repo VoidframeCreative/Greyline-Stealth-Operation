@@ -1,2 +1,52 @@
-# Greyline-Stealth-Operation
-	Objective-Based Tactical FPS Game Developed in Unreal Engine 5.6
+# GREYLINE: STEALTH OPERATION
+
+### First-Person Shooter | Gameplay Prototype
+
+Greyline: Stealth Operation is a greybox FPS gameplay prototype developed in Unreal Engine 5.6 as an independent learning and game development project.
+
+The project focuses on implementing core FPS mechanics, basic enemy AI, stealth-based infiltration, and objective-driven gameplay.
+
+## 🎮 Gameplay Overview
+
+Players infiltrate a hostile perimeter and complete mission objectives through two possible approaches:
+
+- **Stealth Approach:** Maintain stealth while navigating through enemy-controlled areas.
+- **Combat Approach:** Engage hostile forces directly using firearms.
+
+## 🎯 Core Gameplay Systems
+
+- First-Person Movement and Shooting
+- Basic Enemy AI and Patrol Behaviour
+- Stealth and Direct Combat Approaches
+- Objective-Based Mission Progression
+- Security Access Override
+- Intelligence Collection
+- Extraction-Based Mission Objectives
+
+## 🗺️ Level Design
+
+The project uses greybox environments to develop and test gameplay mechanics, spatial layouts, player navigation, and combat encounters.
+
+## 🛠️ Technical Information
+
+| Category | Details |
+|---|---|
+| Engine | Unreal Engine 5.6 |
+| Genre | FPS / Stealth |
+| Perspective | First Person |
+| Platform | Windows PC |
+| Development | Solo Project |
+| Development Stage | Greybox Prototype |
+
+## 📸 Gameplay Screenshots
+
+Screenshots showcasing the current greybox environment and implemented gameplay systems.
+
+
+## 👨‍💻 Project Purpose
+
+Developed to explore and implement fundamental FPS gameplay systems, enemy behaviour, mission objectives, and stealth-oriented level design using Unreal Engine 5.6.
+
+---
+
+**Developed by VoidFrame**
