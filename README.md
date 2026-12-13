@@ -43,6 +43,13 @@ The project uses greybox environments to develop and test gameplay mechanics, sp
 
 https://voidframecreative.itch.io/greyline-stealth-operations
 
+## 🎬 Cinematic Trailer
+
+Get a glimpse of Greyline: Stealth Operation.
+
+[![Watch Trailer](https://img.youtube.com/vi/https://youtu.be/loOZlm37Z58/maxresdefault.jpg)](https://www.youtube.com/watch?v=https://youtu.be/loOZlm37Z58)
+
+
 ## 📸 Gameplay Screenshots
 
 Screenshots showcasing the current greybox environment and implemented gameplay systems.
