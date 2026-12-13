@@ -51,7 +51,7 @@ Get a glimpse of Greyline: Stealth Operation.
 
 Get a glimpse of Greyline: Stealth Operation.
 
-[![Watch Trailer](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=https://youtu.be/loOZlm37Z58)
+[![Watch Trailer](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=loOZlm37Z58)
 
 ## 📸 Gameplay Screenshots
 
